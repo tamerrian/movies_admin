@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+
+# Media (загруженные файлы — не коммитим)
+movies_admin/media/posters/*
+movies_admin/media/trailers/*
+!movies_admin/media/posters/.gitkeep
+!movies_admin/media/trailers/.gitkeep
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
